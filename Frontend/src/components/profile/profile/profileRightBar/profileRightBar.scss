@@ -1,0 +1,59 @@
+.profileRightBar {
+  flex: 3;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  box-sizing: border-box;
+
+  .leaderboard-wrapper {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 40px 20px;
+    width: 100%;
+    max-width: 350px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+
+    .leaderboard-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .coming-soon {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #666;
+      background: #f9f9f9;
+      border: 1px dashed #ccc;
+      border-radius: 12px;
+      padding: 20px;
+    }
+  }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .profileRightBar {
+    padding: 15px;
+
+    .leaderboard-wrapper {
+      max-width: 100%;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  /* Hide entire ProfileRightBar container */
+  .profileRightBar {
+    display: none !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .profileRightBar {
+    display: none !important;
+  }
+}

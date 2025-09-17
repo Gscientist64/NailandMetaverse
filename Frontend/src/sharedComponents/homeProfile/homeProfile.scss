@@ -1,0 +1,151 @@
+.home {
+  &-background {
+    position: sticky;
+    top: 7%;
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 10px;
+    background: linear-gradient(
+      to top,
+      #807878 -119%,
+      rgba(0, 0, 0, 0.25) 101%,
+      #00000040 -197%
+    );
+    width: 100%;
+    max-width: 100%; // prevent overflow
+  }
+
+  &-person {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    background: var(--bg-gradient);
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 70px;
+    flex-wrap: wrap; // allow stacking on small screens
+
+    .left > img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .right {
+      flex: 1;
+      min-width: 120px;
+
+      p {
+        margin: 0;
+        padding: 0;
+        font-size: 0.8rem;
+        font-weight: 400;
+        word-break: break-word;
+      }
+
+      h5 {
+        margin-bottom: 0;
+        font-weight: 600;
+        font-size: var(--font-xsmall);
+      }
+    }
+  }
+
+  &-group {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+
+    img {
+      width: 30px;
+      height: 21px;
+    }
+
+    h5 {
+      font-size: 0.9rem;
+    }
+  }
+
+  &-people {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    img {
+      width: 25px;
+      height: 25px;
+    }
+
+    h6 {
+      font-size: 0.85rem;
+    }
+
+    .follow-btn {
+      padding: 5px 12px;
+      font-size: 0.8rem;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  }
+
+  /* -------- Responsive tweaks -------- */
+  @media (max-width: 768px) {
+    &-person {
+      flex-direction: column;
+      align-items: flex-start;
+      margin-bottom: 30px;
+    }
+
+    &-group {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    &-people {
+      flex-direction: column;
+      align-items: flex-start;
+      button {
+        align-self: flex-start;
+      }
+    }
+  }
+
+  @media (max-width: 480px) {
+    &-background {
+      padding: 15px;
+    }
+
+    &-person .left > img {
+      width: 40px;
+      height: 40px;
+    }
+
+    &-person .right h5 {
+      font-size: 0.85rem;
+    }
+
+    &-person .right p {
+      font-size: 0.75rem;
+    }
+  }
+}
+
+.initials {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #6c63ff;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+  text-transform: uppercase;
+  cursor: pointer;
+}

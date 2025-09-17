@@ -1,0 +1,228 @@
+.main-header {
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999999;
+  background-color: var(--bg-app);
+
+  .header-wrapper {
+    height: 70px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    /* Left Section */
+    .ph-left {
+      flex: 2;
+
+      .logo img {
+        width: 50px;
+        height: 50px;
+        object-fit: cover;
+      }
+    }
+
+    /* Middle Section */
+    .ph-middle {
+      flex: 8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .scan-btn {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        width: 80%;
+        padding: 6px 14px;
+        border-radius: 10px;
+        font-size: var(--font-xsmall);
+        cursor: pointer;
+        background-color: var(--color-primary-50);
+
+        .scan {
+          color: var(--color-neutral-2-200);
+          white-space: nowrap;
+        }
+
+        img {
+          width: 32px;
+          height: 32px;
+          border-radius: 50%;
+          cursor: pointer;
+        }
+      }
+    }
+
+    /* Right Section */
+    .ph-right {
+      flex: 2;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 16px;
+
+      .chat,
+      .notification {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 36px;
+        width: 36px;
+        border-radius: 50%;
+        cursor: pointer;
+        background-color: rgb(56, 15, 15);
+
+        img {
+          width: 16px;
+          height: 16px;
+        }
+
+        .chat-count,
+        .notif-count {
+          position: absolute;
+          top: 4px;
+          right: 4px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          height: 10px;
+          width: 10px;
+          padding: 6px;
+          border-radius: 50%;
+          border: 1px solid var(--color-neutral-2-900);
+          background-color: var(--error);
+          font-size: var(--font-xsmall);
+        }
+      }
+
+      img {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        cursor: pointer;
+      }
+
+      .profile-initials {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background-color: #6b4226; // brown
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 16px;
+        cursor: pointer;
+      }
+
+      .profile-img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+    }
+  }
+
+  /* Responsive Design */
+  @media (max-width: 1024px) {
+    .header-wrapper {
+      .ph-middle {
+        .scan-btn {
+          font-size: 12px;
+          padding: 4px 10px;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .header-wrapper {
+      height: 60px;
+      gap: 10px;
+
+      .ph-left {
+        .logo img {
+          width: 40px;
+          height: 40px;
+        }
+      }
+
+      .ph-middle {
+        flex: 6;
+
+        .scan-btn {
+          width: auto;
+          padding: 4px 8px;
+
+          .scan {
+            display: none; // hide text, keep icon only
+          }
+        }
+      }
+
+      .ph-right {
+        gap: 10px;
+
+        .chat,
+        .notification {
+          height: 30px;
+          width: 30px;
+
+          img {
+            width: 14px;
+            height: 14px;
+          }
+        }
+
+        img {
+          width: 30px;
+          height: 30px;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 480px) {
+    .header-wrapper {
+      padding: 6px;
+      height: 55px;
+
+      .ph-middle {
+        display: none; // hide scan button completely
+      }
+
+      .ph-left {
+        flex: 1;
+      }
+
+      .ph-right {
+        flex: 1;
+        gap: 8px;
+      }
+    }
+  }
+}
+
+/* Fallback initials styling */
+.initials {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #3e2007;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: uppercase;
+  cursor: pointer;
+}

@@ -1,0 +1,77 @@
+@use "../../global.scss" as *;
+
+.chat-header {
+  margin-top: -10px;
+  width: 100%;
+  height: 30px;
+  z-index: 99999;
+
+  .ch-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--color-neutral-2-700);
+    padding: 5px;
+    border-radius: 10px;
+
+    .ch-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      img {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      .user-name {
+        display: flex;
+        flex-direction: column;
+
+        .u-name {
+          font-size: var(--font-xsmall);
+          font-weight: 500;
+        }
+
+        .u-online {
+          font-size: var(--font-xsmall);
+          color: var(--color-primary);
+        }
+      }
+    }
+    .ch-right {
+      display: flex;
+
+      .online-user {
+        position: relative;
+
+        img {
+          width: 30px;
+          height: 30px;
+          object-fit: cover;
+          border-radius: 50%;
+          margin-left: -48px;
+        }
+
+        .user-count {
+          position: absolute;
+          top: -6px;
+          right: 8px;
+          background-color: var(--error);
+          color: var(--color-light);
+          font-size: 10px;
+          font-weight: bold;
+          width: 18px;
+          height: 18px;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          z-index: 1;
+        }
+      }
+    }
+  }
+}

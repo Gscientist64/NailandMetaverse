@@ -1,0 +1,85 @@
+@use "../../../global.scss" as *;
+
+.community-chat-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 10px;
+  background: linear-gradient(
+    to right,
+    var(--color-neutral-2-600),
+    var(--color-neutral-2-900)
+  );
+
+  .pc-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    img {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .user-info {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      margin: 16px 0;
+
+      .name {
+        font-weight: 500;
+      }
+
+      .email {
+        font-size: var(--font-xsmall);
+      }
+    }
+
+    .desc {
+      text-align: center;
+    }
+  }
+
+  .pc-bottom {
+    display: flex;
+    flex-direction: column;
+
+    .follows {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: var(--font-xsmall);
+      margin: -14px 0 14px 0;
+
+      .f-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        border-right: 1px solid var(--border-color);
+      }
+    }
+
+    button {
+      padding: 8px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background-color: var(--color-primary);
+      font-size: var(--font-small);
+      font-weight: 500;
+      color: var(--color-light);
+    }
+  }
+}

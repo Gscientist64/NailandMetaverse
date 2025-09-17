@@ -1,0 +1,70 @@
+.home-wrapper {
+  display: flex;
+  justify-content: space-between;
+  height: 100vh;
+
+  .main-content {
+    flex-grow: 1;
+    margin-left: 300px; /* Adjust this based on your sidebar size */
+    padding-top: 60px;  /* Space for the fixed post creation box */
+    position: relative;
+
+    /* Post Creation Box Styles */
+    .post-creation-container {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background-color: white; /* Adjust to your needs */
+      border-bottom: 1px solid #ccc;
+      padding: 20px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+  }
+
+  /* Left Sidebar */
+  .home-leftbar {
+    width: 300px;  /* Adjust based on your design */
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    background-color: #f4f4f4; /* Adjust according to your theme */
+    padding: 20px;
+  }
+
+  /* Right Sidebar */
+  .home-rightbar {
+    width: 300px;  /* Adjust based on your design */
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    background-color: #f4f4f4; /* Adjust according to your theme */
+    padding: 20px;
+  }
+
+  @media (max-width: 768px) {
+    .home-wrapper {
+      flex-direction: column;
+
+      .home-leftbar,
+      .home-rightbar {
+        position: static;
+        width: 100%;
+      }
+
+      .main-content {
+        margin-left: 0;
+        margin-right: 0;
+      }
+
+      .post-creation-container {
+        position: fixed;
+        top: 60px;  /* Adjust if necessary */
+        left: 0;
+        width: 100%;
+        z-index: 10;
+      }
+    }
+  }
+}

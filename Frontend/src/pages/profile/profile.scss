@@ -1,0 +1,100 @@
+@use "../../global.scss" as *;
+
+
+.profile {
+  margin-top: 5px;
+  font-size: var(--font-regular);
+  // font-weight: 500;
+  display: flex;
+  // overflow-y: auto;
+  // align-items: center;
+  justify-content: center;
+  // position: relative;
+  // background-color: var(--bg-app);
+  width: 100%;
+  // height: auto; 
+
+  float: right;
+//   .profile-dashboard {
+//     background-color: var(--bg-gradient);
+//     padding: 2rem;
+//     border-radius: 1rem;
+//     width: 300px;
+//     color: var(--color-white);
+//     font-family: sans-serif;
+//     box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+//   }
+
+//   .close-icon {
+//   font-size: var(--font-regular);
+//   color: var(--color-white);
+//   position: absolute;
+//   top: 2rem;
+//   right: 27rem;
+//   cursor: pointer;
+//   transition: color 0.2s;
+
+//   &:hover {
+//     color: var(--color-secondary-500);
+//   }
+// }
+
+
+//   .profile-header {
+//     display: flex;
+//     align-items: center;
+//     gap: 1rem;
+//     margin-bottom: 2rem;
+
+//     .profile-img {
+//       width: 50px;
+//       margin-left: 35px;
+//       height: 50px;
+//       border-radius: 50%;
+//       object-fit: cover;
+//     }
+
+//     .profile-name {
+//       font-size: var(--font-xsmall);
+//       font-family: var(--font-family);
+//       color: var(--color-white);
+//     }
+//   }
+
+//   .profile-menu {
+//     list-style: none;
+   
+
+//     .menu-item {
+//       white-space: nowrap;
+//       padding: 0.5rem 1rem;
+//       cursor: pointer;
+
+//       .icon {
+//         margin-right: 2rem;
+//         font-size: var(--font-regular);
+//         color: var(--color-white);
+//       }
+
+//       .label {
+//         color: var(--color-white);
+//         transition: color 0.2s ease-in-out;
+//       }
+
+//       &:hover .label {
+//         color: var(--color-secondary-500);
+//       }
+//     }
+
+//     .menu-spacer {
+//       height: 2rem;
+//     }
+//   }
+}
+.profile > div{
+  width: 100%;
+  flex: 1;
+  height: 90vh;
+  overflow-y: scroll;
+  scrollbar-width: none;
+}

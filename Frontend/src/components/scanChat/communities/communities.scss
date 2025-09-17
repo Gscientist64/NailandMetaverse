@@ -1,0 +1,82 @@
+@use "../../../global.scss" as *;
+
+.communities {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  margin-bottom: 100px;
+  gap: 8px;
+  padding: 10px;
+  background-color: var(--color-primary-800);
+  }
+  
+
+//   &::-webkit-scrollbar {
+//     display: none;
+//   }
+
+//   // For Firefox
+//   scrollbar-width: none;
+
+//   // For Internet Explorer and Edge (Legacy)
+//   -ms-overflow-style: none;
+
+//   .c-item {
+//     display: flex;
+//     align-items: center;
+//     justify-content: space-between;
+//     gap: 10px;
+//     cursor: pointer;
+
+//     .c-left {
+//       display: flex;
+//       align-items: center;
+//       gap: 10px;
+
+//       img {
+//         width: 30px;
+//         height: 30px;
+//         border-radius: 50%;
+//         object-fit: cover;
+//       }
+
+//       .c-texts {
+//         display: flex;
+//         flex-direction: column;
+
+//         .name {
+//           font-size: var(--font-small);
+          
+//         }
+
+//         .last-message {
+//           font-size: var(--font-xsmall);
+//           color: var(--color-neutral-1-700);
+//         }
+//       }
+//     }
+
+//     .c-right {
+//       display: flex;
+//       flex-direction: column;
+//       gap: 5px;
+//       font-size: var(--font-xsmall);
+//       color: var(--color-neutral-1-700);
+
+//       .unread {
+//         align-self: flex-end;
+//         width: 4px;
+//         height: 4px;
+//         border-radius: 10px;
+//         padding: 6px;
+//         text-align: center;
+//         display: flex;
+//         align-items: center;
+//         justify-content: center;
+//         background-color: var(--color-secondary-300);
+//         color: var(--color-primary-700);
+//       }
+//     }
+//   }
+// }

@@ -1,0 +1,61 @@
+.chat-right {
+  flex: 0 0 300px; // Default width
+  max-width: 350px;
+  min-width: 240px;
+
+  // ✅ Use CSS media query instead of @include tablet
+  @media (max-width: 1024px) {
+    display: none; // hide on tablets/small screens
+  }
+
+  .cr-wrapper {
+    padding: 8px;
+    width: 100%;   
+    background-color: var(--bg-app);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+    margin-top: -70px;
+    margin-right: 10px;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    .list-container {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--color-primary-800);
+      border-radius: 10px;
+      margin-top: 20px;
+      max-height: 400px;
+      overflow-y: auto;
+      scroll-behavior: smooth;
+
+      .title {
+        padding: 6px 12px;
+        font-weight: bold;
+        font-size: var(--font-small);
+      }
+
+      .empty {
+        padding: 12px;
+        color: var(--color-neutral-1-700);
+        font-size: var(--font-xsmall);
+        text-align: center;
+      }
+
+      .list {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        font-size: var(--font-xsmall);
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+.feed-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  margin-top: 80px; /* Adjust this value based on your header height */
+  padding-top: 20px; /* space below PostNow sticky box */
+}
+
+.feed-item {
+  background-color: var(--app-bg, #fff);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+
+  .feed-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      background-color: #6c63ff;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+
+    .username {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .timestamp {
+      font-size: 0.8rem;
+      color: #777;
+      margin-left: auto;
+    }
+  }
+
+  .feed-content {
+    font-size: 0.9rem;
+    color: #111;
+    white-space: pre-wrap;
+  }
+
+  .feed-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+
+    img {
+      width: 100%;
+      max-width: calc(50% - 0.25rem);
+      border-radius: 8px;
+      object-fit: cover;
+    }
+  }
+
+  .feed-actions {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid #eee;
+
+    button {
+      background: none;
+      border: none;
+      color: #555;
+      cursor: pointer;
+      font-weight: 500;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: var(--primary-color, #007bff);
+      }
+    }
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .feed-container {
+    max-width: 100%; /* stretch fully on tablets */
+    padding: 0 10px; /* add side padding */
+  }
+}
+
+@media (max-width: 480px) {
+  .feed-container {
+    width: 100%;
+    margin: 0; /* remove side margin */
+    padding: 0 8px;
+  }
+
+  .feed-item {
+    .feed-header {
+      gap: 0.5rem;
+    }
+
+    .feed-content {
+      font-size: 0.85rem;
+    }
+
+    .feed-actions {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+    }
+  }
+}

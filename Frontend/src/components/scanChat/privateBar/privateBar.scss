@@ -1,0 +1,208 @@
+@use "../../../global.scss" as *;
+
+.private-bar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: var(--color-primary-800);
+
+  .pc-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 10px;
+    background-color: var(--color-primary-800);
+    
+    .pb-right {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: var(--color-primary-50);
+      color: var(--color-neutral-2-900);
+      padding: 5px 10px;
+      border-radius: 10px;
+
+      .pb-user-info {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        img {
+          width: 30px;
+          height: 30px;
+          border-radius: 50%;
+          object-fit: cover;
+        }
+
+        .pb-texts {
+          display: flex;
+          flex-direction: column;
+
+          .pb-name {
+            font-size: var(--font-small);
+            font-weight: 600;
+          }
+
+          .pb-online {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+
+            .online-indicator {
+              width: 6px;
+              height: 6px;
+              border-radius: 50%;
+              background-color: var(--color-secondary-300);
+            }
+
+            .online-text {
+              font-size: var(--font-xsmall);
+            }
+          }
+        }
+      }
+
+      .pb-dot {
+        font-size: 20px;
+        cursor: pointer;
+      }
+    }
+  }
+
+  .scrollable-content {
+    flex: 1;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+    padding: 10px;
+
+    &::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background-color: var(--color-primary-300);
+      border-radius: 10px;
+    }
+
+    .encrypted-chat {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-top: 30px;
+      font-size: var(--font-xsmall);
+      color: var(--color-primary-100);
+
+      svg {
+        margin-bottom: 6px;
+      }
+    }
+
+    .chat-messages,
+    .chat-messages-left {
+      margin-top: 20px;
+
+      .name-chat {
+        font-size: var(--font-small);
+        margin-bottom: 5px;
+        display: flex;
+        justify-content: end;
+      }
+       
+
+      .chat-text,
+      .chat-text-left {
+        padding: 10px;
+        border-radius: 12px;
+        max-width: 80%;
+      }
+
+      .chat-text {
+        background-color: var(--color-primary-50);
+        color: rgb(15, 15, 15);
+        border-top-right-radius: 0;
+      }
+
+      .chat-text-left {
+        background-color: var(--color-primary-300);
+        color: #fff;
+        margin-left: auto;
+        border-top-left-radius: 0;
+        
+      }
+
+      p {
+        margin-top: 5px;
+        font-size: var(--font-xsmall);
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        
+
+        .read-icon,
+        .read-icon-left {
+          margin-left: 5px;
+          color: var(--color-secondary-300);
+        }
+      }
+      .time-display{
+         margin-right: 70px;
+      }
+    }
+  }
+
+  .display-input {
+    position: sticky;
+    bottom: 0;
+    background-color: var(--color-primary-800);
+    z-index: 9;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+
+    .input-field {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-radius: 10px;
+      padding: 10px;
+      background-color: var(--color-primary-400);
+
+      .input {
+        flex: 1;
+        border: none;
+        outline: none;
+        background: transparent;
+        font-size: var(--font-small);
+        color: var(--color-primary-50);
+
+        &::placeholder {
+          color: var(--color-primary-50);
+        }
+      }
+
+      .icon {
+        font-size: 20px;
+        cursor: pointer;
+        color: var(--color-primary-50);
+      }
+    }
+
+    .send-icon {
+  color: var(--color-secondary-300);
+  background-color: var(--color-primary-400);
+  padding: 10px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+    }
+  }
+}

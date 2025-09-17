@@ -1,0 +1,17 @@
+.home-rightbar {
+  flex: 1.6;
+  max-width: 300px;
+  margin-top: 70px;
+
+  .hmr-wrapper {
+    position: sticky;
+    top: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  @media (max-width: 1024px) {
+    display: none;
+  }
+}

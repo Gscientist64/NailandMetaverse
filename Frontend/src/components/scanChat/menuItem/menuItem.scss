@@ -1,0 +1,27 @@
+@use "../../../global.scss" as *;
+
+.menuItem {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 20px;
+  cursor: pointer;
+  color: var(--color-neutral-1-900);
+
+  .img-container {
+    display: flex;
+
+    img {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  &.active,
+  &:hover {
+    background-color: var(--color-secondary-300);
+    color: var(--color-neutral-2-800);
+    border-radius: 10px;
+  }
+}

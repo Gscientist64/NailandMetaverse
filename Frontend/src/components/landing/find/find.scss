@@ -1,0 +1,120 @@
+@use "../../../global.scss" as *;
+
+.find {
+  width: 100%;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+
+  .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px 20px; // reduce side padding on mobile
+    max-width: 1200px;
+
+    .f-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+
+      @include tabLet {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 20px;
+      }
+
+      .ft-left {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        .f-texts {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+
+          .f-title {
+            font-size: 40px;
+            font-weight: 600;
+
+            @include tabLet {
+              font-size: 28px;
+            }
+
+            @include mobile {
+              font-size: 22px;
+              line-height: 1.3;
+            }
+          }
+
+          .f-desc {
+            font-size: 20px;
+            line-height: 1.5;
+            font-weight: 500;
+            color: #dcdcdc;
+
+            @include tabLet {
+              font-size: 16px;
+            }
+
+            @include mobile {
+              font-size: 14px;
+            }
+          }
+        }
+
+        .f-buttons {
+          display: flex;
+          align-items: center;
+          gap: 15px;
+          flex-wrap: wrap; // allow wrapping on small screens
+          justify-content: flex-start;
+
+          @include tabLet {
+            justify-content: center;
+          }
+
+          button {
+            cursor: pointer;
+            padding: 12px 20px;
+            border-radius: 8px;
+            border: 1px solid #fff;
+            background-color: #2b241a;
+            color: #fff;
+            font-size: 14px;
+
+            &.get-started {
+              background-color: #927f79;
+              border: none;
+            }
+
+            @include mobile {
+              width: 100%; // full-width buttons on small screens
+              max-width: 300px;
+            }
+          }
+        }
+      }
+
+      .ft-right {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+
+        img {
+          width: 100%;
+          height: auto;
+          max-width: 450px;
+
+          @include mobile {
+            max-width: 280px;
+          }
+        }
+      }
+    }
+  }
+}

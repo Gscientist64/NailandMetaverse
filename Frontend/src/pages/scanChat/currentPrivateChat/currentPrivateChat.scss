@@ -1,0 +1,23 @@
+@use "../../../global.scss" as *;
+
+.current-chat {
+  flex: 6;
+  background: var(--bg-app);
+
+  .cc-wrapper {
+    background-color: var(--color-primary-800);
+    // position: sticky;
+    // top: 80px;
+    width: 98%;
+    height: 100vh;
+    padding: 20px;
+    opacity: 0.88;
+    display: flex;
+    padding-bottom: 100px;
+    margin-left: 8px;
+    margin-right: 100px;
+
+    .cpc-content {
+    }
+  }
+}

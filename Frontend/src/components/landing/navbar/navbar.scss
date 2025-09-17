@@ -1,0 +1,139 @@
+@use "../../../global.scss" as *;
+
+.navbar {
+  height: 75px;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  backdrop-filter: blur(20px);
+
+  .wrapper {
+    height: 100%;
+    width: 100%;
+    background-color: #332d2c;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    margin: 10px 30px;
+    border-radius: 10px;
+
+    @include mobile {
+      margin: 10px;
+    }
+
+    .left img {
+      width: 50px;
+      height: 50px;
+      object-fit: cover;
+    }
+
+    .middle {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      animation: slide-in 1.3s ease;
+
+      @include tabLet {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background-color: #332d2c;
+        width: 100%;
+        &.active {
+          display: flex !important;
+          padding: 20px 0;
+          gap: 15px;
+        }
+      }
+
+      span {
+        cursor: pointer;
+        font-size: 20px;
+
+        &.home {
+          border-top: 2px solid #ffc107;
+        }
+      }
+    }
+
+    .hamburger {
+      display: none;
+
+      @include tabLet {
+        display: block;
+        font-size: 28px;
+        cursor: pointer;
+        color: #fff;
+
+        .close {
+          font-size: 28px;
+        }
+      }
+    }
+
+    .right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
+      button {
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: 400;
+        padding: 10px;
+        border-radius: 11px;
+        border: 1px solid #fff;
+        background-color: #2b241a;
+        color: #fff;
+
+        @media (max-width: 430px) {
+          font-size: 12px;
+        }
+
+        &.get-started {
+          background-color: #927f79;
+          border: none;
+        }
+      }
+    }
+  }
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* navbar.scss */
+.navbar-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #927f79;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  margin-right: 10px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}

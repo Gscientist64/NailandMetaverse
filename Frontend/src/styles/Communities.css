@@ -1,0 +1,16 @@
+.community-container {
+    width: 60%;
+    margin: 0 auto; /* Remove top margin */
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: blanchedalmond;
+}
+

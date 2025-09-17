@@ -1,0 +1,66 @@
+.discussion-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  
+}
+
+.discussion-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  
+ 
+
+  .left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    img {
+      width: 26px;  
+      height: 26px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .info{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 100px;
+    //    white-space: nowrap;
+    }
+
+    .info {
+      h4 {
+        margin: 0;
+        font-size: 15px;
+        font-weight: 600;
+        color: #ffff;
+        
+      }
+
+      p {
+        margin: 2px 0 0;
+        font-size: 13px;
+        color: #666;
+        white-space: nowrap;
+      }
+    }
+  }
+
+ span{
+    font-size: 13px;
+    font-weight: 500;
+    color: #666;
+    cursor: pointer;
+    white-space: nowrap;
+    cursor: pointer;
+
+    &:hover {
+      color: #7c7b7b;
+    }
+  }
+}

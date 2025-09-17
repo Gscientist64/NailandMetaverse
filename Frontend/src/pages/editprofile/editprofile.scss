@@ -1,0 +1,160 @@
+@use "../../global.scss" as *;
+
+
+.editprofile-wrapper {
+   background: linear-gradient(to right, rgba(128, 120, 120, 0.6), rgba(128, 120, 120, 0.2));
+   margin: 50px 180px;
+   border-radius: 10px;
+   padding: 20px 70px;
+
+   .profile-pic h6 {
+      display: inline;
+      margin-left: 10px;
+   }
+
+   .upper-form {
+      margin-top: 50px;
+      display: flex;
+   }
+
+   .profile-img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      margin-top: 20px;
+      object-fit: cover;
+      border: 5px solid;
+      padding: 5px;
+      border-color: rgba(3, 92, 37, 0.7);
+    }
+
+   .edit-left {
+      flex: 1;
+      margin-right: 30px;
+   }
+
+   .edit-right {
+      flex: 1;
+   }
+
+   .title {
+      margin-top: 20px;
+      font-weight: 500;
+   }
+
+   .bio {
+      margin-top: 20px;
+   }
+
+   .bio-input {
+      height: 150px;
+   }
+
+   select {
+     width: 100%;
+     padding: 0.5rem;
+     border-radius: 8px;
+     border: 1px solid #ccc;
+     height: 45px;
+     background-color: transparent;
+     color: var(--color-white);
+   }
+
+   .custom-select {
+      background-color: transparent;
+
+      &:focus {
+         border-color: #ccc;
+         outline: none;
+       }
+     
+
+      option {
+         background-color: #1f1f1f;
+         color: #fff;
+       }
+   }
+
+   
+
+   .take-pic {
+      display: flex;
+      justify-content: space-between;
+
+      .info {
+         margin-bottom: 10px;
+      }
+   }
+
+   .portofolio {
+      margin-left: 150px;
+   }
+
+   .paste {
+      margin-top: 30px;
+   }
+
+   .portfolio-link {
+      display: inline;
+      width: 220px;
+      border-style: dashed;
+      margin-right: 10px;
+   }
+
+   .photo-btn {
+      background: none;
+      height: 45px;
+      border-style: dashed;
+      border-radius: 10px;
+      width: 220px;
+      border-color: var(--color-white);
+      color: var(--color-white);
+      margin-right: 10px;
+      font-size: var(--font-small);
+   }
+
+   .submit-btn {
+      background-color: var(--color-primary);
+      border: none;
+      width: 450px;
+      height: 45px;
+      border-radius: 5px;
+      margin-top: 80px;
+      color: var(--color-white);
+   }
+
+   .pic-icon {
+      margin-right: 8px;
+      font-size: 20px;
+   }
+}
+
+.custom-phone-input {
+   width: 100%;
+   border-radius: 8px;
+   border: 1px solid #ccc;
+   height: 45px;
+   color: white;
+}
+ 
+ /* Input field */
+//  .custom-phone-input input {
+//    padding: 10px 12px;
+//    font-size: 16px;
+//    border: none;
+//    width: 100%;
+//    background-color: transparent;
+//  }
+ 
+//  /* Dropdown container */
+//  .custom-phone-input .flag-dropdown {
+//    border-right: 1px solid #ccc;
+//    background-color: transparent;
+//    border-radius: 8px 0 0 8px;
+//  }
+ 
+//  /* Dropdown options */
+//  .custom-phone-input .country-list {
+//    max-height: 200px;
+//    // overflow-y: auto;
+//  }

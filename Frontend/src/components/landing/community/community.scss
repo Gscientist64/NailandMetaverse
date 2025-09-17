@@ -1,0 +1,75 @@
+@use "../../../global.scss" as *;
+
+.community {
+  color: #fff;
+  min-height: 100vh;
+  background: url("/img7.png") no-repeat center center / cover;
+  width: 100vw;
+  margin-top: 20px;
+  padding: 20px;
+
+  .wrapper {
+    height: 100vh;
+    padding: 30px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    width: 50%;
+    flex-direction: column;
+
+    @include mobile {
+      padding: 20px;
+    }
+
+    @include tabLet {
+      width: 100%;
+      gap: 50px;
+    }
+
+    .top-texts {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      h1 {
+        font-size: 40px;
+        background: linear-gradient(to bottom right, #ffc107, #261b17);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 700;
+
+        @include mobile {
+          font-size: 30px;
+        }
+      }
+
+      span {
+        font-size: 20px;
+        line-height: 1.5;
+        font-weight: 500;
+        color: #dcdcdc;
+      }
+    }
+
+    .buttons {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
+      button {
+        cursor: pointer;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #fff;
+        background-color: #2b241a;
+        color: #fff;
+
+        &.get-started {
+          background-color: #927f79;
+          border: none;
+        }
+      }
+    }
+  }
+}

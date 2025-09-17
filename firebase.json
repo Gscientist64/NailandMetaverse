@@ -1,0 +1,6 @@
+{
+  "hosting": {
+    "public": "backend/templates",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
+  }
+}

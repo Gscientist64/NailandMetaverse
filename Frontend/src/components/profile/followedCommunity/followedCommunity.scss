@@ -1,0 +1,42 @@
+.community-grid {
+   display: grid;
+   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+   gap: 1rem;
+   margin-top: 2rem;
+ }
+
+.community-card {
+   background: var(--color-primary-900);
+   padding: 0.75rem;
+   border-radius: 10px;
+   display: flex;
+   flex-direction: column;
+   min-width: 170px;
+
+   .community-img {
+      width: 40px;
+      height: 40px;
+      object-fit: cover;
+      border-radius: 50%;
+      flex-shrink: 0;
+      margin-right: 10px;
+      display: block;
+   }
+
+   .community-title {
+      margin-bottom: 20px;
+   
+      p {
+        margin: 5px 0 0 0;
+        color: var(--color-neutral-1-800);
+      }
+   
+      h6 {
+        margin: 0 ;
+      }
+   }
+
+   .community-desc {
+      color: var(--color-neutral-1-800);
+   }
+}

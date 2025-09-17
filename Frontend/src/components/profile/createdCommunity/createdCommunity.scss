@@ -1,0 +1,54 @@
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.community-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease-in-out;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
+
+.community-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.community-content {
+  padding: 1rem;
+}
+
+.community-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+
+  h6 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  p {
+    font-size: 0.875rem;
+    color: #666;
+    margin: 0;
+  }
+}
+
+.community-desc {
+  font-size: 0.85rem;
+  color: #555;
+  margin-top: 0.5rem;
+}

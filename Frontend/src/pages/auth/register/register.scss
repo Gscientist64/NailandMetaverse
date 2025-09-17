@@ -1,0 +1,403 @@
+@use "../../../global.scss" as *;
+
+.register {
+  display: flex;
+  align-items: flex-start; // ⬅️ don’t center vertically, allows scroll
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  min-height: 100vh;       // ⬅️ ensures full page height
+  width: 100%;
+  overflow-y: auto;        // ⬅️ enables scrolling when needed
+  -webkit-overflow-scrolling: touch; // ⬅️ smooth scroll on iOS
+
+  .reg-left {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+
+    @include tabLet {
+      display: none;
+    }
+
+    img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+
+      @include mobile {
+        width: 120px;
+        height: 120px;
+      }
+    }
+
+    p {
+      font-size: var(--font-large);
+
+      @include mobile {
+        font-size: var(--font-regular);
+      }
+    }
+  }
+
+  .reg-right {
+    flex: 0.5;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+
+    form {
+      padding: 20px 25px;
+      background: linear-gradient(to top, var(--bg-gradient));
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      width: 400px;
+      max-width: 100%;
+      height: auto;
+      border-radius: 15px;
+      z-index: 2;
+
+      @include tabLet {
+        width: 100%;
+        max-width: 450px;
+      }
+
+      @include mobile {
+        width: 100%;
+        max-width: 95%;
+        padding: 25px 20px;
+      }
+
+      h2 {
+        font-weight: 500;
+        font-size: var(--font-large);
+        text-align: center;
+
+        @include mobile {
+          font-size: var(--font-large);
+          margin-bottom: 15px;
+        }
+      }
+
+      .social-login-container {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        .social-btn {
+          width: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background-color: var(--color-primary-300);
+          cursor: pointer;
+          border: none;
+          border-radius: 8px;
+          padding: 12px;
+          gap: 10px;
+          font-weight: 400;
+          color: var(--color-neutral-50);
+
+          img {
+            width: var(--font-regular);
+            height: var(--font-regular);
+            border-radius: 50%;
+            object-fit: cover;
+          }
+
+          @include mobile {
+            font-size: var(--font-regular);
+          }
+        }
+      }
+
+      .or-container {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: var(--font-small);
+        color: var(--bg-gray);
+
+        .line {
+          height: 0.3px;
+          flex: 10;
+          background-color: var(--color-primary-200);
+        }
+
+        .or {
+          flex: 1;
+        }
+      }
+
+      .input-container {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        label {
+          font-weight: 400;
+        }
+
+        .error {
+          color: var(--error);
+        }
+
+        .password-wrapper {
+          position: relative;
+          align-items: center;
+
+          input {
+            padding: 12px;
+            background-color: transparent;
+            border: 1px solid var(--border-color);
+            color: var(--color-base);
+            border-radius: 8px;
+            width: 100%;
+            font-size: var(--font-regular);
+
+            @include mobile {
+              font-size: var(--font-regular);
+              padding: 14px;
+            }
+          }
+
+          .eye-icon {
+            position: absolute;
+            right: 10px;
+            font-size: 18px;
+            top: 0;
+            bottom: 0;
+            display: flex;
+            margin: auto;
+            cursor: pointer;
+            color: var(--color-gray);
+
+            @include mobile {
+              font-size: 16px;
+            }
+          }
+        }
+      }
+
+      .validations {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+
+        .val-item {
+          display: flex;
+          align-items: center;
+
+          .valid {
+            color: var(--success);
+            font-size: var(--font-regular);
+
+            @include mobile {
+              font-size: var(--font-small);
+            }
+          }
+
+          span {
+            font-size: var(--font-xsmall);
+          }
+        }
+      }
+
+      button {
+        border: none;
+        padding: 14px;
+        width: 100%;
+        background-color: var(--color-secondary-500);
+        color: var(--neutral-color-1-50);
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: var(--font-regular);
+
+        @include mobile {
+          padding: 16px;
+          font-size: var(--font-regular);
+        }
+      }
+
+      button:disabled {
+        opacity: 0.5;
+      }
+
+      .agree-container {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        align-items: center;
+        justify-content: center;
+
+        .terms {
+          display: flex;
+          align-items: center;
+          gap: 5px;
+          font-size: var(--font-xsmall);
+
+          input[type="checkbox"] {
+            appearance: none;
+            width: 15px;
+            height: 15px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            background-color: transparent;
+            cursor: pointer;
+            position: relative;
+
+            &:checked {
+              background-color: var(--success);
+            }
+
+            &:checked::after {
+              content: "";
+              position: absolute;
+              top: 2px;
+              left: 5px;
+              width: 3px;
+              height: 8px;
+              border: solid rgb(253, 253, 253);
+              border-width: 0 2px 2px 0;
+              transform: rotate(45deg);
+              display: block;
+            }
+          }
+        }
+
+        .navigate {
+          align-items: center;
+          font-size: var(--font-xsmall);
+          text-align: center;
+        }
+      }
+    }
+  }
+}
+
+// MOBILE VIEW: optimized for small screens
+@include mobile {
+  .register {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 0;
+    min-height: 100vh;
+    width: 100%;
+    overflow-y: auto;
+    align-items: stretch;
+
+    .reg-left {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px 0;
+
+      img {
+        width: 80px;
+        height: 80px;
+      }
+
+      p {
+        display: none;
+      }
+    }
+
+    .reg-right {
+      width: 100%;
+      flex: none;
+      display: flex;
+      justify-content: center;
+
+      form {
+        width: 100%;
+        max-width: 100%;
+        padding: 30px 20px 40px;
+        border-radius: 20px;
+        display: flex;
+        flex-direction: column;
+      
+
+        h2 {
+          font-size: var(--font-large);
+          text-align: center;
+          margin-bottom: 15px;
+        }
+
+        .social-login-container {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+
+          .social-btn {
+            width: 100%;
+            padding: 10px;
+            font-size: 14px;
+
+            img {
+              width: 20px;
+              height: 20px;
+            }
+          }
+        }
+
+        .or-container {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          font-size: 12px;
+
+          .line {
+            flex: 1;
+            height: 0.3px;
+          }
+        }
+
+        .input-container {
+          display: flex;
+          flex-direction: column;
+          gap: 8px;
+
+          input {
+            width: 100%;
+            font-size: 14px;
+            padding: 10px;
+          }
+
+          .eye-icon {
+            font-size: 16px;
+          }
+        }
+
+        .validations {
+          font-size: 12px;
+        }
+
+        button {
+          font-size: 14px;
+          padding: 12px;
+        }
+
+        .agree-container {
+          font-size: 10px;
+          flex-direction: column;
+          align-items: center;
+          gap: 10px;
+        }
+      } // end form
+    } // end reg-right
+  } // end register
+} // end mobile
+
+  

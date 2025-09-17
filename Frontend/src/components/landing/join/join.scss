@@ -1,0 +1,93 @@
+@use "../../../global.scss" as *;
+
+.join {
+  width: 100vw;
+  height: max-content;
+  color: #fff;
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px;
+    width: 100%;
+    margin-right: 12px;
+    @media (max-width: 988px) {
+      flex-direction: column;
+    }
+
+    @include tabLet {
+      align-items: center;
+      justify-content: center;
+    }
+
+    p {
+      font-size: 20px;
+      line-height: 1.5;
+      font-weight: 500;
+      color: #dcdcdc;
+
+      @include tabLet {
+        text-align: center;
+      }
+    }
+
+    .images {
+      gap: 40px;
+      display: flex;
+
+      @include tabLet {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      .img-wrapper {
+        width: 500px;
+        height: 500px;
+        object-fit: cover;
+
+        @include tabLet {
+          width: 400px;
+          height: 400px;
+        }
+
+        img {
+          width: 100%;
+          height: 100%;
+
+          @include tabLet {
+            width: 95%;
+            height: 95%;
+          }
+        }
+      }
+    }
+
+    .f-buttons {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
+      button {
+        cursor: pointer;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #fff;
+        background-color: #2b241a;
+        color: #fff;
+
+        &.get-started {
+          background-color: #927f79;
+          border: none;
+        }
+      }
+    }
+  }
+}

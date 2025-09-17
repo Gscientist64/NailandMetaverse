@@ -1,0 +1,321 @@
+/* ===========================
+   Profile Left Bar Styling
+   =========================== */
+
+.profile-wrapper {
+  background-color: var(--bg-app);
+  padding: 10px;
+  margin: 0 5px 5px 0;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #c6916c; // or any brand color
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+
+/* --- Top Banner --- */
+.world {
+  background-image: url("./Naiworld.jpg");
+  background-position: center;
+  background-size: cover;
+  height: 250px;
+  border-radius: 5px;
+  position: relative;
+  text-align: right;
+  font-size: var(--font-xsmall);
+
+  .link {
+    text-decoration: none;
+    margin-right: 20px;
+    color: var(--bg-gray-300);
+    padding: 8px;
+
+    &:hover {
+      color: var(--color-primary);
+    }
+  }
+}
+
+/* --- Profile Section --- */
+.profile-section {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+
+  @media (max-width: 992px) {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Profile Card */
+  .profile-card {
+    min-width: 320px;
+    max-width: 650px;
+    margin-top: -100px;
+    background: var(--color-primary-800);
+    color: var(--color-white);
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    flex: 1;
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @media (max-width: 768px) {
+      width: 100%;
+      margin-left: 0;
+      margin-top: -60px;
+    }
+
+    .profile-icon {
+      margin: 15px auto 10px auto;
+      display: block;
+      cursor: pointer;
+    }
+
+    .profile-info {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+
+      h4 {
+        font-size: var(--font-large);
+        font-weight: 600;
+        margin: 0;
+        word-break: break-word;
+      }
+
+      .specialization {
+        font-size: var(--font-regular);
+        color: var(--color-neutral-1-800);
+        margin: 0;
+        word-break: break-word;
+      }
+
+      /* Followers Section */
+      .follow {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin-top: 8px;
+
+        p {
+          margin: 0;
+          font-size: var(--font-xsmall);
+          color: var(--color-neutral-1-700);
+        }
+      }
+
+      /* Tags */
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 8px;
+        justify-content: center;
+
+        span {
+          background: var(--color-primary-600);
+          color: var(--color-white);
+          padding: 4px 10px;
+          border-radius: 20px;
+          font-size: var(--font-xsmall);
+          white-space: nowrap;
+        }
+      }
+    }
+
+    /* Decorative Style */
+    .style.clipped {
+      margin-top: 2rem;
+      background: var(--color-white);
+      height: 40px;
+      width: 100%;
+      clip-path: polygon(0 0%, 30% 0, 100% 120px, 100% 100%, 0 100%);
+    }
+
+    /* Quote Section */
+    .quote-section {
+      background: var(--color-white);
+      padding: 16px;
+      border-radius: 0 0 10px 10px;
+      width: 100%;
+
+      .quote {
+        font-size: var(--font-small);
+        color: black;
+        text-align: center;
+        margin: 0 auto;
+        word-break: break-word;
+      }
+
+      .stars {
+        margin-top: 8px;
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+        color: var(--color-primary);
+        font-size: 1.3rem;
+      }
+    }
+  }
+
+  /* Profile Details */
+  .profile-details {
+    background: var(--color-primary-800);
+    flex: 1;
+    color: var(--color-white);
+    margin-top: 5px;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+    @media (max-width: 992px) {
+      width: 100%;
+    }
+
+    .info {
+      p {
+        margin-bottom: 1rem;
+      }
+    }
+
+    .dot {
+      color: var(--color-primary);
+      margin-right: 5px;
+    }
+
+    .answer {
+      margin-left: 16px;
+      font-size: var(--font-xsmall);
+      font-weight: 300;
+    }
+  }
+}
+
+/* --- Followers & Buttons --- */
+.profile-follow-btn {
+  font-size: var(--font-xsmall);
+  background-color: transparent;
+  border: 1px solid var(--color-white);
+  margin-right: 5px;
+  border-radius: 10px;
+  height: 25px;
+  color: var(--color-white);
+  width: 80px;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: var(--color-primary-600);
+    border-color: var(--color-primary-600);
+  }
+}
+
+/* --- Community Section --- */
+.community-section {
+  background-color: var(--color-primary-800);
+  padding: 15px;
+  border-radius: 20px;
+  margin-top: 20px;
+
+  .community-btn {
+    background: none;
+    color: var(--color-white);
+    font-size: var(--font-small);
+    margin: 5px 20px 0 0;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+
+    &.active {
+      border-bottom: 2px solid var(--color-primary);
+      color: var(--color-primary);
+    }
+  }
+
+  .community-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .community-card {
+    background: var(--color-primary-900);
+    padding: 0.75rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    min-width: 170px;
+  }
+
+  .community-img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+
+  .community-title {
+    margin-bottom: 10px;
+
+    h6 {
+      margin: 0;
+    }
+
+    p {
+      margin: 5px 0 0 0;
+      color: var(--color-neutral-1-800);
+    }
+  }
+
+  .community-desc {
+    color: var(--color-neutral-1-800);
+  }
+}
+
+/* --- Mobile Tweaks --- */
+@media (max-width: 576px) {
+  .profile-section {
+    .profile-card {
+      min-width: 100%;
+      margin: 0;
+    }
+
+    .profile-details {
+      padding: 0.75rem;
+    }
+  }
+
+  .community-section {
+    padding: 10px;
+
+    .community-btn {
+      font-size: var(--font-xsmall);
+      margin-right: 10px;
+    }
+
+    .community-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+    }
+  }
+}

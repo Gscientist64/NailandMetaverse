@@ -1,0 +1,19 @@
+.community-chat {
+  flex: 1; /* Use flex-grow to fill remaining space */
+  width: 100%; /* Ensure it fills the entire width */
+  height: 100vh; /* Ensure it takes full height of the viewport */
+  margin-left: 0; /* Remove the left margin */
+  margin-right: 0; /* Remove the right margin */
+  background-color: var(--bg-app);
+  border-radius: 10px;
+
+  .cc-wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border-radius: 10px;
+    margin: 0; /* Remove any margin */
+    padding: 10px;
+    overflow-y: auto;
+  }
+}

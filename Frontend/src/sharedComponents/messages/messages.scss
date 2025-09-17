@@ -1,0 +1,115 @@
+.home {
+  &-messb {
+    position: sticky;
+    top: 7%;
+    padding: 1rem;
+    z-index: 10;
+    h5 {
+      font-weight: 600;
+      font-size: clamp(14px, 2vw, var(--font-regular)); // scales with screen
+    }
+  }
+
+  &-private {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%; // full width on small screens
+    max-width: 300px; // prevents stretching too much on desktops
+    :first-child {
+      opacity: 0.5;
+      font-size: clamp(12px, 1.5vw, 16px);
+    }
+    :nth-child(2) {
+      padding: 10px;
+      font-size: clamp(12px, 1.5vw, 16px);
+    }
+  }
+
+  &-messgs {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border-radius: 10px;
+    backdrop-filter: blur(100px);
+    flex-wrap: wrap; // allow wrapping on mobile
+
+    .left {
+      position: relative;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+
+      span {
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        background: var(--color-secondary-500);
+        border: 2px solid var(--color-primary-500);
+        left: 0;
+        border-radius: 50px;
+        margin-left: -3px;
+        margin-top: -13px;
+        box-shadow: -1px -1px 8px var(--color-white);
+      }
+    }
+
+    .right {
+      h5 {
+        margin-bottom: 8px;
+        white-space: nowrap; // fix for wrapping text
+        font-size: clamp(12px, 1.5vw, var(--font-small));
+        font-weight: 600;
+      }
+      h6 {
+        font-size: clamp(11px, 1.2vw, 14px);
+        font-weight: 400;
+        color: #c4c4c4;
+      }
+    }
+
+    .end {
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 2px;
+      p {
+        margin-bottom: 0px;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        max-width: 120px; // prevent text overflow
+      }
+      span {
+        padding: 6px;
+      }
+    }
+  }
+}
+
+/* 📱 Mobile-first breakpoints */
+@media (max-width: 768px) {
+  .home-messb {
+    top: 0;
+    padding: 0.5rem;
+  }
+
+  .home-private {
+    max-width: 100%;
+    font-size: 14px;
+    span {
+      padding: 6px !important;
+    }
+  }
+
+  .home-messgs {
+    flex-direction: column;
+    align-items: flex-start;
+    .end {
+      align-items: flex-start;
+    }
+  }
+}
